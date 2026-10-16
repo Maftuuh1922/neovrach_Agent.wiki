@@ -1,0 +1,1 @@
+Neovarch Agent · MIT, © 2026 Maftuuh1922 / NeovarchLabs · [Repo](https://github.com/Maftuuh1922/neovrach_Agent) · [Website](https://maftuuh1922.github.io/neorachAgent_lp/) · [Issues](https://github.com/Maftuuh1922/neovrach_Agent/issues) · Isi wiki diambil dari README, CHANGELOG, docs/, dan paper di repo.
